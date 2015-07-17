@@ -1,4 +1,5 @@
 * Fork this repository  
+
 * Clone your fork locally  
 * (Optional) Add the original repository as the remote repository  
     -This is for rebasing in case changes are made to the base repo while you're working
