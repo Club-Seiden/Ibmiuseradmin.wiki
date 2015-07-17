@@ -3,9 +3,7 @@
 * (Optional) Add the original repository as the remote repository  
     -This is for rebasing in case changes are made to the base repo while you're working
 * Create a local feature branch that's descriptive of the issue you're working on  
-    ```
-    git checkoug -b [branch name]
-    ```
+`    git checkout -b [branch name]`  
 * Commit changes locally  
     ```
     git add [files containing changes]
