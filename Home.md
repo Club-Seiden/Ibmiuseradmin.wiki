@@ -1,3 +1,3 @@
 Welcome to the Ibmiuseradmin wiki!
 
-Contributing
+[How to Contribute](https://github.com/Club-Seiden/Ibmiuseradmin/wiki/Contributing)
